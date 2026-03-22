@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-xl rounded-2xl;
+  }
+  .glass-panel {
+    @apply bg-white/40 backdrop-blur-md border border-white/10 shadow-lg rounded-xl;
+  }
+  .btn-primary {
+    @apply px-6 py-2 bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-medium rounded-xl shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300;
+  }
+}
